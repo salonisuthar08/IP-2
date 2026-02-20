@@ -1,0 +1,117 @@
+body{
+    margin:0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(232, 201, 244);
+}
+
+.task-input-container {
+  display: flex;
+  justify-content: center;     
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 0 auto;             
+  max-width: 600px;            
+}
+
+.task-input-container input[type="text"] {
+  flex: 1;
+  min-width: 250px;
+  padding: 10px;
+  font-size: 16px;
+}
+
+ 
+.task-input-container button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.container {
+    background-color: rgb(163, 144, 210);
+    min-height: 400px;
+    height: fit-content;
+    width: 90%;
+    max-width: 600px; 
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 4px 5px 6px;
+    box-sizing: border-box;
+}
+
+
+.header{
+    text-align: center;
+    padding: 10px;
+    font-size: 1.7em;
+    font-weight: 900;
+    border-bottom: 0.5px solid white;
+    margin-bottom: 20px;
+}
+
+.AddTask{
+    display: flex;
+    justify-content: center;
+}
+
+
+
+/*input[type="text"],
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  box-sizing: border-box;
+}*/
+
+button:hover{
+    border: 1px solid black;
+    box-shadow: 2px 2px 2px;
+}
+
+button{
+    background-color: rgb(244, 242, 150);
+    color: rgb(11, 11, 11);
+    padding: 4px;
+    border-radius: 5px;
+}
+
+ul{
+    padding: 15px;
+    
+}
+
+li{
+    display: flex;
+     justify-content: space-between;
+     border: 1px solid white;
+     border-radius: 5px;
+     padding: 8px;
+     margin-bottom: 7px;
+}
+
+li.done{
+    text-decoration: line-through;
+    color: #888;
+    background-color: #d1ffd1;
+}
+
+@media (max-width: 400px) {
+  .task-input-container {
+    flex-direction: column;
+     align-items: stretch;
+  }
+
+  .task-input-container button {
+    width: 100%;
+  }
+}

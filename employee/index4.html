@@ -1,0 +1,56 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Employee Management System</h2>
+
+    <!-- FORM -->
+    <div class="form-section">
+        <input type="text" id="empName" placeholder="Employee Name">
+        <input type="text" id="empDept" placeholder="Department">
+        <input type="number" id="empSalary" placeholder="Salary">
+        <button id="addBtn">Add Employee</button>
+    </div>
+
+    <!-- SEARCH & FILTER -->
+    <div class="filter-section">
+        <input type="text" id="searchInput" placeholder="Search by Name or ID">
+        
+        <select id="deptFilter">
+            <option value="">All Departments</option>
+            <option value="HR">HR</option>
+            <option value="IT">IT</option>
+            <option value="Finance">Finance</option>
+        </select>
+
+        <input type="number" id="minSalary" placeholder="Min Salary">
+        <input type="number" id="maxSalary" placeholder="Max Salary">
+    </div>
+
+    <!-- TABLE -->
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Salary</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="employeeTable">
+        </tbody>
+    </table>
+
+</div>
+
+<script src="script4.js"></script>
+</body>
+</html>
